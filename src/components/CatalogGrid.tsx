@@ -7,6 +7,7 @@ import {
   StyleSheet,
   Text,
   View,
+  type FlatListProps,
   type StyleProp,
   type ViewStyle,
 } from 'react-native';
@@ -44,7 +45,7 @@ export interface CatalogGridProps {
   style?: StyleProp<ViewStyle>;
   contentContainerStyle?: StyleProp<ViewStyle>;
   /** Extra FlatList content above the grid. */
-  ListHeaderComponent?: ReactElement | null;
+  ListHeaderComponent?: FlatListProps<EmbedListing>['ListHeaderComponent'];
   testID?: string;
 }
 
