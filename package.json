@@ -1,6 +1,6 @@
 {
   "name": "@crossly/react-native",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "React Native (and Expo) components for the Crossly storefront: a native product grid, buy button and Vault Markets widgets on the public embed API. No WebView.",
   "license": "MIT",
   "author": "Crossly",
