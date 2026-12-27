@@ -1,30 +1,26 @@
-# @crossly/react-native
+<p align="center">
+  <a href="https://crossly.net"><img src="https://crossly.net/logo.png" alt="Crossly" height="64"></a>
+</p>
+<h1 align="center">@crossly/react-native</h1>
+<p align="center">React Native and Expo components for the Crossly storefront: a native product grid, buy button and Vault Markets widgets.</p>
+<p align="center">
+  <a href="https://crossly.net"><img src="https://raw.githubusercontent.com/crossly-dev/.github/main/badges/official-sdk.svg" alt="Official Crossly SDK" height="28"></a><br>
+  <a href="https://www.npmjs.com/package/@crossly/react-native"><img src="https://img.shields.io/npm/v/@crossly/react-native" alt="npm"></a>
+  <a href="https://www.npmjs.com/package/@crossly/react-native"><img src="https://img.shields.io/npm/dm/@crossly/react-native" alt="npm downloads"></a>
+  <a href="https://github.com/crossly-dev/crossly-react-native/actions/workflows/ci.yml"><img src="https://github.com/crossly-dev/crossly-react-native/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/crossly-dev/crossly-react-native#expo"><img src="https://img.shields.io/badge/expo-compatible-000020" alt="Expo"></a>
+  <a href="https://github.com/crossly-dev/crossly-react-native/blob/main/LICENSE"><img src="https://img.shields.io/github/license/crossly-dev/crossly-react-native" alt="License"></a>
+</p>
+<p align="center">
+  <a href="https://crossly.net/docs">Docs</a> ·
+  <a href="https://crossly.net/docs/ref-embeds">Guide</a> ·
+  <a href="https://crossly.net/register">Free account</a> ·
+  <a href="https://github.com/crossly-dev">All Crossly repos</a>
+</p>
 
-[![npm](https://img.shields.io/npm/v/@crossly/react-native?color=10b981&label=npm)](https://www.npmjs.com/package/@crossly/react-native)
-[![CI](https://github.com/crossly-dev/crossly-react-native/actions/workflows/ci.yml/badge.svg)](https://github.com/crossly-dev/crossly-react-native/actions/workflows/ci.yml)
-[![Expo](https://img.shields.io/badge/expo-compatible-000020)](#expo)
-[![types](https://img.shields.io/npm/types/@crossly/react-native)](./src/index.ts)
-[![license](https://img.shields.io/github/license/crossly-dev/crossly-react-native)](./LICENSE)
+## Quick start
 
-The [Crossly](https://crossly.net) storefront in a React Native or Expo app, drawn with native views: a product
-grid, a buy button, and Vault Markets price widgets.
-
-React Native has no DOM and no custom elements, so this package doesn't wrap
-[`@crossly/embed`](https://github.com/crossly-dev/crossly-embed). It talks to the **same public endpoints** that
-the embed calls, in the same way:
-
-| | request |
-|---|---|
-| catalog | `GET https://crossly.net/api/embed/v1/catalog?limit=` |
-| checkout | `POST https://crossly.net/api/embed/v1/checkout` `{ items: [{ listingId, quantity }], returnUrl? }` |
-| index | `GET https://crossly.net/api/embed/v1/vault/index/:slug?range=` |
-| mark | `GET https://crossly.net/api/embed/v1/vault/mark?bookKey=&range=` |
-
-Every request sends your **publishable key** in `x-crossly-key`, with `credentials: 'omit'`. The key is public by
-design: it can read your own active listings and start a checkout, and nothing else. Payment happens on the
-Crossly-hosted checkout, in a browser, never in your app.
-
-## Install
+### Install
 
 ```bash
 npm install @crossly/react-native
@@ -34,7 +30,7 @@ npx expo install expo-web-browser
 
 Peers: `react` and `react-native` (0.74+). No native modules, no linking, no pods.
 
-## Quick start
+### Use it
 
 Mint a key in **Crossly → Settings → Embeds**. Leave its origin allowlist **empty** (see
 [Keys and origins](#keys-and-origins)).
@@ -59,7 +55,27 @@ export default function Shop() {
 }
 ```
 
-A complete Expo app is in [`examples/expo`](./examples/expo).
+A complete Expo app is in [`examples/expo`](https://github.com/crossly-dev/crossly-react-native/tree/main/examples/expo).
+
+## Overview
+
+The [Crossly](https://crossly.net) storefront in a React Native or Expo app, drawn with native views: a product
+grid, a buy button, and Vault Markets price widgets.
+
+React Native has no DOM and no custom elements, so this package doesn't wrap
+[`@crossly/embed`](https://github.com/crossly-dev/crossly-embed). It talks to the **same public endpoints** that
+the embed calls, in the same way:
+
+| | request |
+|---|---|
+| catalog | `GET https://crossly.net/api/embed/v1/catalog?limit=` |
+| checkout | `POST https://crossly.net/api/embed/v1/checkout` `{ items: [{ listingId, quantity }], returnUrl? }` |
+| index | `GET https://crossly.net/api/embed/v1/vault/index/:slug?range=` |
+| mark | `GET https://crossly.net/api/embed/v1/vault/mark?bookKey=&range=` |
+
+Every request sends your **publishable key** in `x-crossly-key`, with `credentials: 'omit'`. The key is public by
+design: it can read your own active listings and start a checkout, and nothing else. Payment happens on the
+Crossly-hosted checkout, in a browser, never in your app.
 
 ## Components
 
@@ -197,4 +213,14 @@ could drift. The imports are `import type`, so none of the embed's DOM code reac
 
 ## License
 
-[MIT](./LICENSE)
+[MIT](https://github.com/crossly-dev/crossly-react-native/blob/main/LICENSE)
+
+---
+
+<p align="center">
+  <a href="https://crossly.net"><img src="https://raw.githubusercontent.com/crossly-dev/.github/main/badges/crossly.svg" alt="Crossly"></a>
+</p>
+<p align="center">
+  <b>Crossly</b>: list once, sell everywhere.<br>
+  <a href="https://crossly.net">Website</a> · <a href="https://crossly.net/docs">API docs</a> · <a href="https://github.com/crossly-dev/crossly-sdk">SDK</a> · <a href="https://github.com/crossly-dev/crossly-cli">CLI</a> · <a href="https://github.com/crossly-dev/crossly-mcp">MCP</a> · <a href="https://github.com/crossly-dev">All repos</a>
+</p>
