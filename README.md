@@ -32,7 +32,7 @@ Peers: `react` and `react-native` (0.74+). No native modules, no linking, no pod
 
 ### Use it
 
-Mint a key in **Crossly → Settings → Embeds**. Leave its origin allowlist **empty** (see
+Mint a key in **Crossly → Settings → API & developers → Embed keys**. Leave its origin allowlist **empty** (see
 [Keys and origins](#keys-and-origins)).
 
 ```tsx
